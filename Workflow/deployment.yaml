@@ -1,0 +1,17 @@
+name: test deployment
+on:
+  push:
+    branches:
+      - ci/cd
+jobs: 
+  test-deployment:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+        name: enter linux command
+        run: echo "Hello World"
+
+      - name: run linux command
+        run: ls -la
